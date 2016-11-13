@@ -31,3 +31,12 @@ API for submitting Jimmy's answer.Takes:
 
 Returns:
 * status (string) - true or false success
+
+### Check - /check
+
+Polling to see if answer is complete.Takes:
+* key (int) - the query id.
+
+Returns:
+* answer (query object) - If an answer exists it returns the whole object: key, text, type, answer
+* status (string) - true or false success
