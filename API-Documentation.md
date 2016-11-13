@@ -15,4 +15,11 @@ Returns:
 * key (int) - id of the query you just made.
 * status (string) - true or false success
 
+### Queue - /queue
+
+Return 10 elements on top of queue.Takes: nothing at the moment.
+
+Returns:
+* queue (list) - list of Query objects with key, type, and text.
+* status (string) - true or false success
 
