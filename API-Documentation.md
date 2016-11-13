@@ -17,9 +17,17 @@ Returns:
 
 ### Queue - /queue
 
-Return 10 elements on top of queue.Takes: nothing at the moment.
+Return 10 elements on top of queue. Takes: nothing at the moment.
 
 Returns:
 * queue (list) - list of Query objects with key, type, and text.
 * status (string) - true or false success
 
+### Answer - /answer
+
+API for submitting Jimmy's answer.Takes:
+* key (int) - the query id.
+* answer (string) - Jimmy's string answer. Max length 500 characters at the moment.
+
+Returns:
+* status (string) - true or false success
