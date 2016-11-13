@@ -40,3 +40,11 @@ Polling to see if answer is complete.Takes:
 Returns:
 * answer (query object) - If an answer exists it returns the whole object: key, text, type, answer
 * status (string) - true or false success
+
+### Recent - /recent
+
+Return 10 most recently answered queries. Takes: nothing at the moment.
+
+Returns:
+* recents (list) - list of Query objects with key, type, text, and answer.
+* status (string) - true or false success
