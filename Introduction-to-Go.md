@@ -23,6 +23,8 @@ go install
 jimmify-server
 ```
 
+Once you clone the server in to the /src directory you will need to run ```go get``` in order to get the sqlite driver. 
+
 ## Architecture
 
 The current implementation has three "go packages". The main package at the root contains the main file which starts the server. The handlers package contains all of the individual endpoint handlers, and the DB package contains the database-specific functions. In the main package, something from the db package would be accessed using ```db.Whatever```.
