@@ -1,0 +1,18 @@
+### Index - /index
+
+Indicates whether application is live on port 3000.
+
+Returns:
+* status (string) - true
+
+### Query - /query
+
+Create a search query for Jimmy to answer.Takes:
+* text (string) - the query text.
+* type (string) - query type. "search" for the search page. Allows for some flexibility.
+
+Returns:
+* key (int) - id of the query you just made.
+* status (string) - true or false success
+
+
