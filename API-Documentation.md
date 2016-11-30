@@ -1,11 +1,11 @@
-### Index - /index
+### Index - /api/index
 
 Indicates whether application is live on port 3000.
 
 Returns:
 * status (string) - true
 
-### Query - /query
+### Query - /api/query
 
 Create a search query for Jimmy to answer.Takes:
 * text (string) - the query text.
@@ -15,7 +15,7 @@ Returns:
 * key (int) - id of the query you just made.
 * status (string) - true or false success
 
-### Queue - /queue
+### Queue - /api/queue
 
 Return 10 elements on top of queue. Takes: nothing at the moment.
 
@@ -23,7 +23,7 @@ Returns:
 * queue (list) - list of Query objects with key, type, and text.
 * status (string) - true or false success
 
-### Answer - /answer
+### Answer - /api/answer
 
 API for submitting Jimmy's answer.Takes:
 * key (int) - the query id.
@@ -32,7 +32,7 @@ API for submitting Jimmy's answer.Takes:
 Returns:
 * status (string) - true or false success
 
-### Check - /check
+### Check - /api/check
 
 Polling to see if answer is complete.Takes:
 * key (int) - the query id.
@@ -41,7 +41,7 @@ Returns:
 * answer (query object) - If an answer exists it returns the whole object: key, text, type, answer
 * status (string) - true or false success
 
-### Recent - /recent
+### Recent - /api/recent
 
 Return 10 most recently answered queries. Takes: nothing at the moment.
 
