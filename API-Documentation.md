@@ -38,7 +38,7 @@ Polling to see if answer is complete.Takes:
 * key (int) - the query id.
 
 Returns:
-* answer (query object) - If an answer exists it returns the whole object: key, text, type, answer
+* answer (query object) - If an answer exists it returns the string answer.
 * status (string) - true or false success
 
 ### Recent - /api/recent
