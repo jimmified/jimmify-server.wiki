@@ -27,7 +27,7 @@ Returns:
 
 API for submitting Jimmy's answer.Takes:
 * key (int) - the query id.
-* answer (string) - Jimmy's string answer. Max length 500 characters at the moment.
+* answer (string) - Jimmy's string answer. Max length 800 characters at the moment.
 
 Returns:
 * status (string) - true or false success
