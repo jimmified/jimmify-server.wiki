@@ -8,7 +8,7 @@ Returns:
 ### Query - /api/query
 
 Create a search query for Jimmy to answer.Takes:
-* text (string) - the query text.
+* text (string) - the query text. Max of 255 characters. 
 * type (string) - query type. "search" for the search page. Allows for some flexibility.
 
 Returns:
