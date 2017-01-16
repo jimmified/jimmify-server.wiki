@@ -15,6 +15,15 @@ Returns:
 * token (string) - 7-day JWT token.
 * status (string) - true or false success
 
+### Renew- /api/renew
+
+Create a search query for Jimmy to answer.Takes:
+* token (string) - the token to test
+
+Returns:
+* token (string) - 7-day JWT token if token was still good.
+* status (string) - False if token had expired.
+
 ### Query - /api/query
 
 Create a search query for Jimmy to answer.Takes:
