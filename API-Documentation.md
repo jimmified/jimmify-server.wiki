@@ -5,6 +5,16 @@ Indicates whether application is live on port 3000.
 Returns:
 * status (string) - true
 
+### Login- /api/login
+
+Create a search query for Jimmy to answer.Takes:
+* username (string) - Saved in the token, but not really used. 
+* password (string) - Password saved in JPASS environment variable.
+
+Returns:
+* token (string) - 7-day JWT token.
+* status (string) - true or false success
+
 ### Query - /api/query
 
 Create a search query for Jimmy to answer.Takes:
