@@ -59,6 +59,7 @@ Polling to see if answer is complete.Takes:
 
 Returns:
 * answer (query object) - If an answer exists it returns the string answer.
+* text (string) - the user's search query text
 * status (string) - true or false success
 
 ### Recent - /api/recent
