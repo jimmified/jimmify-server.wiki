@@ -68,3 +68,14 @@ Return 10 most recently answered queries. Takes: nothing at the moment.
 Returns:
 * recents (list) - list of Query objects with key, type, text, and answer.
 * status (string) - true or false success
+
+### Question - /api/question
+
+Return the search query text for a query id. Takes:
+* key (int) - the query id.
+
+Returns:
+* key (int) - id of the query
+* text (string) - the user's search query text
+* type (string) - query type. "search" for the search page. Allows for some flexibility.
+* status (string) - true or false success
