@@ -48,6 +48,8 @@ API for submitting Jimmy's answer.Takes:
 * key (int) - the query id.
 * answer (string) - Jimmy's string answer. Max length 800 characters at the moment.
 * token (int) - JWT token.
+* type (string) - the type of query you are answering.
+* list (list[string]) - any list of information that can be included with the answer. 
 
 Returns:
 * status (string) - true or false success
@@ -60,6 +62,7 @@ Polling to see if answer is complete.Takes:
 Returns:
 * answer (query object) - If an answer exists it returns the string answer.
 * text (string) - the user's search query text
+* list (list[string]) - the list answer component.
 * status (string) - true or false success
 
 ### Recent - /api/recent
