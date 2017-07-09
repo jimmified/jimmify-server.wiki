@@ -3,7 +3,7 @@
 Indicates whether application is live on port 3000.
 
 Returns:
-* status (string) - true
+* status (boolean) - true
 
 ### Login- /api/login
 
@@ -13,7 +13,7 @@ Create a search query for Jimmy to answer.Takes:
 
 Returns:
 * token (string) - 7-day JWT token.
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Renew- /api/renew
 
@@ -22,7 +22,7 @@ Create a search query for Jimmy to answer.Takes:
 
 Returns:
 * token (string) - 7-day JWT token if token was still good.
-* status (string) - False if token had expired.
+* status (boolean) - False if token had expired.
 
 ### Query - /api/query
 
@@ -32,7 +32,7 @@ Create a search query for Jimmy to answer.Takes:
 
 Returns:
 * key (int) - id of the query you just made.
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Queue - /api/queue
 
@@ -40,7 +40,7 @@ Return 10 elements on top of queue. Takes: nothing at the moment.
 
 Returns:
 * queue (list) - list of Query objects with key, type, and text.
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Answer - /api/answer
 
@@ -52,7 +52,7 @@ API for submitting Jimmy's answer.Takes:
 * list (list[string]) - any list of information that can be included with the answer. 
 
 Returns:
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Check - /api/check
 
@@ -63,7 +63,7 @@ Returns:
 * answer (query object) - If an answer exists it returns the string answer.
 * text (string) - the user's search query text
 * list (list[string]) - the list answer component.
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Recent - /api/recent
 
@@ -71,7 +71,7 @@ Return 10 most recently answered queries. Takes: nothing at the moment.
 
 Returns:
 * recents (list) - list of Query objects with key, type, text, and answer.
-* status (string) - true or false success
+* status (boolean) - true or false success
 
 ### Question - /api/question
 
@@ -82,4 +82,4 @@ Returns:
 * key (int) - id of the query
 * text (string) - the user's search query text
 * type (string) - query type. "search" for the search page. Allows for some flexibility.
-* status (string) - true or false success
+* status (boolean) - true or false success
