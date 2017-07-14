@@ -39,7 +39,7 @@ Returns:
 Return 10 elements on top of queue. Takes: nothing at the moment.
 
 Returns:
-* queue (list) - list of Query objects with key, type, and text.
+* queue (list) - list of Query objects with key, type, text, and paid.
 * status (boolean) - true or false success
 
 ### Answer - /api/answer
@@ -70,7 +70,7 @@ Returns:
 Return 10 most recently answered queries. Takes: nothing at the moment.
 
 Returns:
-* recents (list) - list of Query objects with key, type, text, and answer.
+* recents (list) - list of Query objects with key, type, text, answer, and paid.
 * status (boolean) - true or false success
 
 ### Question - /api/question
